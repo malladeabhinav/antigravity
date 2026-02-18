@@ -18,7 +18,7 @@ function App() {
 
   return (
     <div style={{ padding: "20px" }}>
-      <h1>Antigravity + GSD</h1>
+      <h1>Antigravity + GSD Made By Abhinav Mallade</h1>
 
       <input
         type="text"
